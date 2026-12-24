@@ -3,6 +3,14 @@
 (function () {
   const CHANGELOG = [
     {
+      version: 'v1.0.2',
+      date: '24 Dec 2026',
+      features: [
+        'The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log.'
+      ],
+      bugs: []
+    },
+    {
       version: 'v1.0.1',
       date: '28 Nov 2026',
       features: [
@@ -46,6 +54,13 @@
   ];
 
   const CHANGELOG_TH = {
+    'v1.0.2': {
+      date: '24 ธ.ค. 2569',
+      features: [
+        'เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้'
+      ],
+      bugs: []
+    },
     'v1.0.1': {
       date: '28 พ.ย. 2569',
       features: [

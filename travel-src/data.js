@@ -2,7 +2,8 @@
 // Follows Bedside UI rules: bilingual EN/TH (drug names stay in English; disease names keep English + Thai support).
 (function () {
   const CHANGELOG = [
-    {
+    {version:"v1.0.3",date:"1 Jan 2027",features:["The title header now has a soft colour for the app’s topic."],bugs:[]},
+{
       version: 'v1.0.2',
       date: '24 Dec 2026',
       features: [
@@ -53,7 +54,7 @@
     }
   ];
 
-  const CHANGELOG_TH = {
+  const CHANGELOG_TH = {"v1.0.3":{date:"1 ม.ค. 2570",features:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"],bugs:[]},
     'v1.0.2': {
       date: '24 ธ.ค. 2569',
       features: [
